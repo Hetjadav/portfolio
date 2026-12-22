@@ -1,0 +1,288 @@
+/* ==========================================
+   CONTACT SECTION
+   OLIVE & CLAY THEME
+========================================== */
+
+.het-contact {
+  position: relative;
+  padding: 110px 8%;
+  background: var(--bg, #171c18);
+  border-top: 1px solid var(--border, #3d493d);
+}
+
+.het-contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+
+.het-contact-header {
+  margin-bottom: 50px;
+}
+
+.het-contact-label {
+  color: var(--clay, #e4a98c);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0 0 20px;
+}
+
+.het-contact-header h2 {
+  color: var(--text, #f1eee5);
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 20px;
+}
+
+.het-contact-header h2 span {
+  color: var(--olive, #c6d58a);
+}
+
+.het-contact-description {
+  max-width: 650px;
+  color: var(--muted, #b8c0b2);
+  font-size: 17px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* CONTACT GRID */
+
+.het-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* CONTACT CARDS */
+
+.het-contact-card {
+  position: relative;
+  display: block;
+  min-width: 0;
+  padding: 35px 28px;
+
+  background: var(--surface, #252d26);
+  border: 1px solid var(--border, #3d493d);
+  border-radius: 18px;
+
+  color: var(--text, #f1eee5);
+  text-decoration: none;
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+a.het-contact-card {
+  cursor: pointer;
+}
+
+.het-contact-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--olive, #c6d58a);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.2),
+    0 0 25px rgba(198, 213, 138, 0.1);
+}
+
+/* ICON */
+
+.het-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 58px;
+  height: 58px;
+  margin-bottom: 25px;
+
+  border-radius: 14px;
+  background: rgba(198, 213, 138, 0.08);
+  color: var(--olive, #c6d58a);
+  font-size: 28px;
+}
+
+/* CARD TEXT */
+
+.het-contact-type {
+  display: block;
+  color: var(--clay, #e4a98c);
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.het-contact-card h3 {
+  color: var(--text, #f1eee5);
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ARROW */
+
+.het-contact-arrow {
+  position: absolute;
+  top: 30px;
+  right: 28px;
+
+  color: var(--olive, #c6d58a);
+  font-size: 22px;
+
+  transition: transform 0.3s ease;
+}
+
+.het-contact-card:hover .het-contact-arrow {
+  transform: translate(4px, -4px);
+}
+
+/* RESUME SECTION */
+
+.het-resume-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  margin-top: 55px;
+  padding: 35px;
+
+  background: var(--surface, #252d26);
+  border: 1px solid var(--border, #3d493d);
+  border-radius: 18px;
+}
+
+.het-resume-content {
+  flex: 1;
+}
+
+.het-resume-content h3 {
+  color: var(--text, #f1eee5);
+  font-size: 22px;
+  margin: 0 0 12px;
+}
+
+.het-resume-content p {
+  max-width: 550px;
+  color: var(--muted, #b8c0b2);
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* RESUME BUTTONS */
+
+.het-resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.het-resume-view,
+.het-resume-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 15px 22px;
+  border-radius: 12px;
+
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.het-resume-view {
+  background: transparent;
+  border: 1px solid var(--border, #3d493d);
+  color: var(--text, #f1eee5);
+}
+
+.het-resume-view:hover {
+  border-color: var(--olive, #c6d58a);
+  color: var(--olive, #c6d58a);
+  transform: translateY(-3px);
+}
+
+.het-resume-download {
+  background: var(--olive, #c6d58a);
+  border: 1px solid var(--olive, #c6d58a);
+  color: var(--bg, #171c18);
+}
+
+.het-resume-download:hover {
+  background: var(--clay, #e4a98c);
+  border-color: var(--clay, #e4a98c);
+  transform: translateY(-3px);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+  .het-contact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .het-resume-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 700px) {
+  .het-contact {
+    padding: 80px 25px;
+  }
+
+  .het-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .het-contact-card {
+    padding: 28px 24px;
+  }
+
+  .het-resume-box {
+    padding: 25px;
+  }
+
+  .het-resume-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .het-resume-view,
+  .het-resume-download {
+    width: 100%;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .het-contact-card,
+  .het-contact-arrow,
+  .het-resume-view,
+  .het-resume-download {
+    transition: none;
+  }
+
+  .het-contact-card:hover,
+  .het-resume-view:hover,
+  .het-resume-download:hover {
+    transform: none;
+  }
+}
